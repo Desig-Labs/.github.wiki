@@ -1,1 +1,1 @@
-Welcome to the Desig Improvement Proposal System - DeIP!
+Welcome to the Desig!
